@@ -1,8 +1,8 @@
 // Naive or Brute Force Solution O(N ** 2):T and O(1):S (using nested loops)
 function containsDuplicateNaive(nums) {
-    for(let i = 0; i < len; i++)
-        for(let j = i + 1; j < len; j++) {
-            if(nextNum === currNum)
+    for(let i = 0; i < nums.length; i++)
+        for(let j = i + 1; j < nums.length; j++) {
+            if(nums[j] === nums[i])
                 return true
         }
     
